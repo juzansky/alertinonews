@@ -1,0 +1,6 @@
+.env 
+__pycache__/ 
+*.pyc 
+ff_week_cache.json 
+sent_ff_events*.txt 
+sent_articles.txt
